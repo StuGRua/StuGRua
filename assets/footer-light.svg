@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 88" width="1200" height="88" role="img" aria-label="Closing Quote Banner (Light)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="hairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d97706" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    </style>
+  </defs>
+  <rect x="12" y="6" width="1176" height="76" rx="12" fill="url(#bgGrad)" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="180" y="6" width="840" height="1.2" fill="url(#hairline)"/>
+  <rect x="180" y="81" width="840" height="1.2" fill="url(#hairline)"/>
+  <text x="600" y="39" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="#1e293b">「 曾经在遗留代码里游泳，现在一边让大模型在游戏里互相算计，一边用代码给脑内分镜调动作。 」</text>
+  <text x="600" y="64" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="1.2" fill="#64748b">RefactoringHero · StuG_III · Shanghai</text>
+</svg>

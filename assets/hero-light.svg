@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="RefactoringHero / StuG_III GitHub Profile Hero Banner (Light)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="22%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#d97706" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="84%" cy="62%" r="44%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#0284c7" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="55%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="frameStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#cbd5e1" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="spectrumBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#e2e8f0" stroke-width="0.9" opacity="0.8"/>
+    </pattern>
+    <clipPath id="outerClip">
+      <rect x="12" y="12" width="1176" height="296" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.86); }
+      }
+      @keyframes pulseRing {
+        0% { opacity: 0.6; r: 4.5px; }
+        100% { opacity: 0; r: 12px; }
+      }
+      .live-dot { animation: pulseDot 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .live-ring { animation: pulseRing 2.4s cubic-bezier(0.2, 0.8, 0.4, 1) infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <rect x="12" y="12" width="1176" height="296" fill="url(#bgGrad)"/>
+    <rect x="12" y="12" width="1176" height="296" fill="url(#microGrid)"/>
+    <rect x="12" y="12" width="1176" height="296" fill="url(#goldGlow)"/>
+    <rect x="12" y="12" width="1176" height="296" fill="url(#cyanGlow)"/>
+    <circle cx="1090" cy="40" r="140" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 6" opacity="0.7"/>
+    <circle cx="1090" cy="40" r="95" fill="none" stroke="#d97706" stroke-width="0.9" opacity="0.22"/>
+  </g>
+
+  <rect x="12" y="12" width="1176" height="296" rx="16" fill="none" stroke="url(#frameStroke)" stroke-width="1.3"/>
+
+  <!-- Corner HUD Ticks -->
+  <path d="M 28 12 L 12 12 L 12 28" fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 1172 12 L 1188 12 L 1188 28" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 12 292 L 12 308 L 28 308" fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 1188 292 L 1188 308 L 1172 308" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Eyebrow Pill -->
+  <rect x="56" y="42" width="408" height="28" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="74" cy="56" r="3.5" fill="#d97706"/>
+  <text x="86" y="60" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#475569">SHANGHAI · CODE × AI AGENTS × CREATIVE MEDIA</text>
+
+  <!-- Display Name & Handle -->
+  <text x="56" y="126" class="sans" font-size="44" font-weight="800" letter-spacing="-0.6" fill="url(#goldText)">RefactoringHero</text>
+  <text x="418" y="124" class="mono" font-size="22" font-weight="500" fill="#64748b">/ StuG_III</text>
+
+  <!-- Tagline -->
+  <text x="56" y="172" class="sans" font-size="17" font-weight="600" fill="#0f172a">写代码，也做视频 —— 让大模型下场打游戏，也用代码把脑内分镜拍成片。</text>
+  <text x="56" y="203" class="sans" font-size="13.5" fill="#475569">《AI 游戏竞技场》发起人 · B 站创作者 · Agent 工程与 Homelab 折腾者</text>
+
+  <!-- 3 Focus Pills -->
+  <g>
+    <rect x="56" y="232" width="150" height="36" rx="9" fill="#fffbeb" stroke="#d97706" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="75" cy="250" r="4" fill="#d97706"/>
+    <text x="88" y="255" class="sans" font-size="13.5" font-weight="600" fill="#92400e">AI 游戏竞技场</text>
+
+    <rect x="220" y="232" width="194" height="36" rx="9" fill="#f0f9ff" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="239" cy="250" r="4" fill="#0284c7"/>
+    <text x="252" y="255" class="sans" font-size="13.5" font-weight="600" fill="#075985">媒体企划 &amp; 视觉二创</text>
+
+    <rect x="428" y="232" width="176" height="36" rx="9" fill="#ecfdf5" stroke="#059669" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="447" cy="250" r="4" fill="#059669"/>
+    <text x="460" y="255" class="sans" font-size="13.5" font-weight="600" fill="#065f46">Agent / Bot 工程</text>
+  </g>
+
+  <!-- Right Studio Telemetry Panel -->
+  <rect x="784" y="38" width="362" height="244" rx="14" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="784" y="38" width="362" height="44" rx="14" fill="#f8fafc"/>
+  <rect x="784" y="68" width="362" height="14" fill="#f8fafc"/>
+  <line x1="784" y1="82" x2="1146" y2="82" stroke="#e2e8f0" stroke-width="1"/>
+
+  <circle cx="808" cy="60" r="4.5" fill="none" stroke="#059669" stroke-width="1.5" class="live-ring"/>
+  <circle cx="808" cy="60" r="4.5" fill="#059669" class="live-dot"/>
+  <text x="824" y="64" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#475569">STUDIO TELEMETRY</text>
+  <rect x="1062" y="49" width="66" height="22" rx="11" fill="#ecfdf5" stroke="#059669" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="1095" y="64" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#059669">ACTIVE</text>
+
+  <!-- Telemetry Rows -->
+  <text x="806" y="116" class="mono" font-size="11.5" fill="#64748b">FLAGSHIP</text>
+  <text x="1124" y="116" text-anchor="end" class="sans" font-size="13.5" font-weight="700" fill="#b45309">AI 游戏竞技场 (5 期已上线)</text>
+  <line x1="806" y1="130" x2="1124" y2="130" stroke="#f1f5f9" stroke-width="1"/>
+
+  <text x="806" y="154" class="mono" font-size="11.5" fill="#64748b">CHANNEL</text>
+  <text x="1124" y="154" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#e11d48">Bilibili @StuG_III</text>
+  <line x1="806" y1="168" x2="1124" y2="168" stroke="#f1f5f9" stroke-width="1"/>
+
+  <text x="806" y="192" class="mono" font-size="11.5" fill="#64748b">OPEN ART</text>
+  <text x="1124" y="192" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#0284c7">98 Assets · CC BY-NC-SA</text>
+  <line x1="806" y1="206" x2="1124" y2="206" stroke="#f1f5f9" stroke-width="1"/>
+
+  <text x="806" y="230" class="mono" font-size="11.5" fill="#64748b">STACK</text>
+  <text x="1124" y="230" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#0f172a">Python · TS · C# · Go</text>
+
+  <!-- Spectrum Bar -->
+  <rect x="806" y="254" width="318" height="4" rx="2" fill="#e2e8f0"/>
+  <rect x="806" y="254" width="246" height="4" rx="2" fill="url(#spectrumBar)"/>
+</svg>

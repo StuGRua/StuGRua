@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-label="AI Game Arena Flagship Spotlight (Dark)">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d111c"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="goldBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e4bd64" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#242d42" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7df9c"/>
+      <stop offset="100%" stop-color="#e4bd64"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    </style>
+  </defs>
+
+  <rect x="12" y="10" width="1176" height="210" rx="14" fill="url(#cardBg)" stroke="url(#goldBorder)" stroke-width="1.2"/>
+
+  <!-- Top Header -->
+  <rect x="36" y="27" width="134" height="24" rx="12" fill="#231d10" stroke="#e4bd64" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="103" y="43" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#f5d78e">FLAGSHIP SERIES</text>
+
+  <text x="184" y="46" class="sans" font-size="20" font-weight="800" fill="url(#goldAccent)">AI 游戏竞技场 · AI Game Arena</text>
+  <text x="1164" y="45" text-anchor="end" class="sans" font-size="13" fill="#94a3b8">真实游戏环境 · 统一工具面 · 禁 SL · 可核验战报</text>
+
+  <!-- Card 1 -->
+  <rect x="36" y="70" width="348" height="100" rx="10" fill="#131927" stroke="#242d42" stroke-width="1"/>
+  <rect x="36" y="70" width="348" height="3" rx="1.5" fill="#e4bd64" fill-opacity="0.75"/>
+  <rect x="54" y="86" width="30" height="20" rx="5" fill="#231d10" stroke="#e4bd64" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="69" y="100" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#e4bd64">01</text>
+  <text x="94" y="101" class="sans" font-size="15" font-weight="700" fill="#f1f5f9">真实游戏沙盒</text>
+  <text x="54" y="127" class="sans" font-size="12.5" font-weight="600" fill="#cbd5e1">BLACK SOULS II · 《寻找伪人》 · TGA 2026</text>
+  <text x="54" y="149" class="sans" font-size="12" fill="#94a3b8">长程游玩与临场博弈，非静态题库跑分</text>
+
+  <!-- Arrow 1 -->
+  <path d="M 392 120 L 414 120" stroke="#e4bd64" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 409 115 L 416 120 L 409 125" fill="none" stroke="#e4bd64" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 2 -->
+  <rect x="426" y="70" width="348" height="100" rx="10" fill="#131927" stroke="#242d42" stroke-width="1"/>
+  <rect x="426" y="70" width="348" height="3" rx="1.5" fill="#38bdf8" fill-opacity="0.75"/>
+  <rect x="444" y="86" width="30" height="20" rx="5" fill="#0d2231" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="459" y="100" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#38bdf8">02</text>
+  <text x="484" y="101" class="sans" font-size="15" font-weight="700" fill="#f1f5f9">开源桥接与插件</text>
+  <text x="444" y="127" class="sans" font-size="12.5" font-weight="600" fill="#cbd5e1">MCP / C# Named Pipe · 路径守卫 · 图像卸载</text>
+  <text x="444" y="149" class="sans" font-size="12" fill="#94a3b8">决策与执行严格分离，不泄露玩家未见信息</text>
+
+  <!-- Arrow 2 -->
+  <path d="M 782 120 L 804 120" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 799 115 L 806 120 L 799 125" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 3 -->
+  <rect x="816" y="70" width="348" height="100" rx="10" fill="#131927" stroke="#242d42" stroke-width="1"/>
+  <rect x="816" y="70" width="348" height="3" rx="1.5" fill="#3ce5b4" fill-opacity="0.75"/>
+  <rect x="834" y="86" width="30" height="20" rx="5" fill="#0c2821" stroke="#3ce5b4" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="849" y="100" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#3ce5b4">03</text>
+  <text x="874" y="101" class="sans" font-size="15" font-weight="700" fill="#f1f5f9">公开战报与互动</text>
+  <text x="834" y="127" class="sans" font-size="12.5" font-weight="600" fill="#cbd5e1">8~12 AI 同场竞技 · 98 张立绘 · B 站官方 Toy</text>
+  <text x="834" y="149" class="sans" font-size="12" fill="#94a3b8">启动提示词、工具 Schema 与封票脚本全公开</text>
+
+  <!-- Bottom Telemetry Strip -->
+  <line x1="36" y1="184" x2="1164" y2="184" stroke="#1b2234" stroke-width="1"/>
+  <circle cx="52" cy="202" r="3" fill="#e4bd64"/>
+  <text x="64" y="206" class="sans" font-size="12.5" font-weight="600" fill="#cbd5e1">5 期正片已上线</text>
+
+  <circle cx="290" cy="202" r="3" fill="#38bdf8"/>
+  <text x="302" y="206" class="sans" font-size="12.5" font-weight="600" fill="#cbd5e1">3,494 步结构化行动时间线</text>
+
+  <circle cx="592" cy="202" r="3" fill="#3ce5b4"/>
+  <text x="604" y="206" class="mono" font-size="12" font-weight="600" fill="#cbd5e1">MIT + CC BY-NC-SA 4.0</text>
+
+  <circle cx="888" cy="202" r="3" fill="#fb7299"/>
+  <text x="900" y="206" class="sans" font-size="12.5" font-weight="600" fill="#cbd5e1">2 个 B 站官方互动 Toy 同步上线</text>
+</svg>
